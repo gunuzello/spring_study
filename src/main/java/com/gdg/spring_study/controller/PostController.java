@@ -44,4 +44,11 @@ public class PostController {
     }
 
 
+    // PostController.java 일부
+    @PutMapping("posts/{id}/like")
+    public PostResponseDto addLike(@PathVariable Long id){
+        return postService.addLike(id);
+    }
+
+
 }

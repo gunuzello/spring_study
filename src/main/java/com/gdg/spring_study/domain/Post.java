@@ -52,4 +52,12 @@ public class Post {
         this.title = title;
         this.content = content;
     }
+
+    // 5주차
+    @Column(nullable = false)
+    private int likeCount = 0;
+
+    public void addLike(){
+        this.likeCount++;
+    }
 }

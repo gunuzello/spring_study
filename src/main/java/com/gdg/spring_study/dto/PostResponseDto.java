@@ -11,7 +11,8 @@ public record PostResponseDto(
         String title,
         String content,
         String author,
-        LocalDateTime createdDate
+        LocalDateTime createdDate,
+        int likeCount
 ) {
     // 엔티티를 DTO로 변환하는 생성자
     public PostResponseDto(Post post) {
@@ -20,7 +21,8 @@ public record PostResponseDto(
                 post.getTitle(),
                 post.getContent(),
                 post.getAuthor(),
-                post.getCreatedDate()
+                post.getCreatedDate(),
+                post.getLikeCount()
         );
 
 
